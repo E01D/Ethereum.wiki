@@ -17,3 +17,17 @@ Repeat Passphrase: *Remember your password*
 Address: {Your address will be here}
 
 ```
+To see the accounts that you have created within Geth (not testnet), type this into your command prompt:
+
+```
+C:>geth account list
+Account #0: {Your address Here} keystore://C:\Your file location
+
+```
+
+To see the accounts that you have created within Testnet, type this into your command prompt:
+```
+C:>geth --testnet account list
+Account #0: {Your address Here} keystore://C:\Your file location
+
+```
