@@ -1,10 +1,19 @@
 # Creating Accounts with Geth
-Lucky for us, the developers who created Geth made the CLI navigation easy to use. To create an account with Geth, you should type:
+Lucky for us, the developers who created Geth made the CLI navigation easy to use. To create an account with Geth, you should type this into your Command Prompt:
 ```
-        C:>Geth Account New
-        Your new account is locked with a password. Please give a password. Do not forget this password.
-        Passphrase: *Enter your Password Here*
-        Repeat Passphrase: *Remember your password*
-        Address: {Your address will be here}
-```
+C:>geth account new
+Your new account is locked with a password. Please give a password. Do not forget this password.
+Passphrase: *Enter your Password Here*
+Repeat Passphrase: *Remember your password*
+Address: {Your address will be here}
 
+```
+To create an account with Ethereum's Testnet, type this into your command Prompt
+```
+C:>geth --testnet account new
+Your new account is locked with a password. Please give a password. Do not forget this password.
+Passphrase: *Enter your Password Here*
+Repeat Passphrase: *Remember your password*
+Address: {Your address will be here}
+
+```
