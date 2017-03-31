@@ -28,6 +28,14 @@ The next step is to open Visual Studio and create a new project. After the proje
 
 After downloading and installing **Geth**, open up a Command Prompt. In the Command Prompt, navigate to your **Geth.exe** program. Your Command Prompt should look something like this: 
 
+```
+C:\Program Files\Geth>
+```
+In the command line type 'geth --testnet' and press enter. This will start the test chain needed to verify your blockchain transaction. 
+
+```
+C:\Program Files\Geth>geth --testnet
+```
 ## Step 4: Create a Transaction
 
 Now that you have installed the required dependences, it is time to create and mine (verify) that transaction on a testchain. Using the code below, you can run and verify a simple transaction 
@@ -81,7 +89,7 @@ namespace NethereumTutorials
                 receipt = await web3Geth.Eth.Transactions.GetTransactionReceipt.SendRequestAsync(transactionHash);
 
             }
-
+           
             var contractAddress = receipt.ContractAddress;
             var contract = web3Geth.Eth.GetContract(abi, contractAddress);
             //after the entire transaction takes place multiply the numbers
