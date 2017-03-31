@@ -26,7 +26,7 @@ The next step is to open Visual Studio and create a new project. After the proje
 
 ## Step 3: Setting up Testchain
 
-Next, you need to create a test chain by downloading the Nethereum Master files from Juan Blanco. This file can be found here: <https://github.com/Nethereum/Nethereum>. You will also need to download Geth from Ethereum's website. After downloading both programs, copy all of the Geth files and paste them into the Nethereum Master folder labeled "testchain". My file location to paste the Geth files looks like this:
+Next, you need to create a test chain by downloading the Nethereum Master files from Juan Blanco. This repository can be found here: <https://github.com/Nethereum/Nethereum>. You will also need to download Geth from Ethereum's website. Geth can be found here: <https://geth.ethereum.org/downloads/>. After downloading both programs, copy all of the Geth files and paste them into the Nethereum Master folder labeled "testchain". My file location to paste the Geth files looks like this:
 ```
 C:\Users\Bennett Farley\Desktop\Nethereum-master\Nethereum-master\testchain
 ```
