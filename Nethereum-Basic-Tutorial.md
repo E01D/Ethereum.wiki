@@ -33,7 +33,7 @@ C:\Users\Bennett Farley\Desktop\Nethereum-master\Nethereum-master\testchain
 
 After pasting them to the testchain folder, you will need to edit the startgeth.bat file. The .bat file looks like this when opened with notepad++:
 
-```shell
+```c#
 RD /S /Q %~dp0\devChain\geth\chainData
 RD /S /Q %~dp0\devChain\geth\dapp
 RD /S /Q %~dp0\devChain\geth\nodes
