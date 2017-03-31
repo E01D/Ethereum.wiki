@@ -44,7 +44,7 @@ geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devC
 
 ```
 
-However, for .bat file to execute you will need to remove 3 '/' that are on the first 3 lines. For example, instead of the line reading RD /S /Q %~dp0\devChain\geth\chainData, it should read RD /S /Q %~dp0devChain\geth\chainData. _Note: Only the '/' between %~dp0 and devChain need to be removed._ The .bat file will look like this when complete:
+However, for .bat file to execute you will need to remove 3 '/' that are on the first 3 lines. For example, instead of the line reading RD /S /Q %~dp0\devChain\geth\chainData, it should read RD /S /Q %~dp0devChain\geth\chainData. **Note: Only the '/' between %~dp0 and devChain need to be removed.** The .bat file will look like this when complete:
 
 ```shell
 RD /S /Q %~dp0devChain\geth\chainData
