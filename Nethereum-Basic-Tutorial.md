@@ -18,7 +18,7 @@ contract test {
     }
 }
 ```
-After the code is written, compile the new contract: (View>Command Palette>Compile Solidity Smart Contract). After the contract is compiled, a test.bin and a test.abi file have been created. 
+After the code is written, compile the new contract: (View>Command Palette>Compile Solidity Smart Contract). After the contract is compiled, a test.bin and a test.abi file should have been created. 
 
 ## Step 2: Install Nethereum
 
@@ -26,15 +26,35 @@ The next step is to open Visual Studio and create a new project. After the proje
 
 ## Step 3: Setting up Testchain
 
-After downloading and installing **Geth**, open up a Command Prompt. In the Command Prompt, navigate to your **Geth.exe** program. Your Command Prompt should look something like this: 
+Next, you need to create a test chain by downloading the Nethereum Master files from Juan Blanco. This file can be found here: <https://github.com/Nethereum/Nethereum>. You will also need to download Geth from Ethereum's website. After downloading both files, copy all of the Geth files and paste them into the Nethereum Master folder labeled "testchain". My file location to paste the Geth files in looks like this:
+```
+C:\Users\Bennett Farley\Desktop\Nethereum-master\Nethereum-master\testchain
+```
+
+After pasting them to the testchain folder, you will need to edit the startgeth.bat file. The .bat file looks like this when opened with notepad++:
+
+```shell
+RD /S /Q %~dp0\devChain\geth\chainData
+RD /S /Q %~dp0\devChain\geth\dapp
+RD /S /Q %~dp0\devChain\geth\nodes
+del %~dp0\devchain\geth\nodekey
+
+geth.exe  --datadir=devChain init genesis_dev.json
+geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
 
 ```
-C:\Program Files\Geth>
-```
-In the command line type 'geth --testnet' and press enter. This will start the test chain needed to verify your blockchain transaction. 
 
-```
-C:\Program Files\Geth>geth --testnet
+However, for .bat file to execute you will need to remove 3 '/' that are on the first 3 lines. For example, instead of the line reading RD /S /Q %~dp0\devChain\geth\chainData, it should read RD /S /Q %~dp0devChain\geth\chainData. **Note: Only the '/' between %~dp0 and devChain need to be removed. ** The .bat file will look like this when complete:
+
+```shell
+RD /S /Q %~dp0devChain\geth\chainData
+RD /S /Q %~dp0devChain\geth\dapp
+RD /S /Q %~dp0devChain\geth\nodes
+del %~dp0\devchain\geth\nodekey
+
+geth.exe  --datadir=devChain init genesis_dev.json
+geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
+
 ```
 ## Step 4: Create a Transaction
 
@@ -72,7 +92,7 @@ namespace NethereumTutorials
             //create a new variable that will be mulitplied if the transaction is recieved.
             var multiplier = 7;
             //Sync up with your TestChain
-            var web3Geth = new Web3Geth("http://192.168.1.102:8545");
+            var web3Geth = new Web3Geth("http://localhost:8545");
             //Send the pack
             var unlockAccountResult = await web3Geth.Personal.UnlockAccount.SendRequestAsync(senderAddress, password, 120);
             Assert.True(unlockAccountResult);
