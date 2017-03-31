@@ -169,7 +169,10 @@ namespace NethereumTutorials
                 receipt = await web3Geth.Eth.Transactions.GetTransactionReceipt.SendRequestAsync(transactionHash);
 
             }
-           
+           //Stop the mining process
+           mineResult = await web3.Miner.Stop.SendRequestAsync();
+            Assert.True(mineResult);
+
             var contractAddress = receipt.ContractAddress;
             var contract = web3Geth.Eth.GetContract(abi, contractAddress);
             //after the entire transaction takes place multiply the numbers
