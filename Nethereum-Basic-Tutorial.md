@@ -38,7 +38,7 @@ C:\Program Files\Geth>geth --testnet
 ```
 ## Step 4: Create a Transaction
 
-Now that you have installed the required dependences, it is time to create and mine (verify) that transaction on a testchain. Using the code below, you can run and verify a simple transaction 
+Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction 
 
 ```C#
 using System;
