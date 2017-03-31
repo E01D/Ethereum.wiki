@@ -74,7 +74,7 @@ geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devC
 
 ```
 
-Now, you need to remove --mine to reduce the amount of workload the CPU will have to perform. Your notepad should now look like this: 
+Now, you can remove --mine to reduce the amount of workload the CPU will have to perform.**This is optional** Your notepad should now look like this: 
 ```
 RD /S /Q %~dp0devChain\geth\chainData
 RD /S /Q %~dp0devChain\geth\dapp
