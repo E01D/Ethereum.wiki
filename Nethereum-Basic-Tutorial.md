@@ -56,7 +56,51 @@ geth.exe  --datadir=devChain init genesis_dev.json
 geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
 
 ```
-## Step 4: Create a Transaction
+## Step 4: Using Geth --Attach (Optional)
+
+Using Visual Studio, Visual Studio Code, and Geth all at the same time can slow down your PC speed. To stop this from happening you can actually run Geth on a separate computer, and "attach" your primary PC to the alternate PC's test chain. For this to work, you will need:
+* a different, but close computer
+* the ability to modify the .bat file again
+
+To speed up the process, refer to step 3 when initially setting up the test chain on the new computer. After setting up the test chain, open up the .bat file in notepad++. Right now, the notepad should read like this:
+```
+RD /S /Q %~dp0devChain\geth\chainData
+RD /S /Q %~dp0devChain\geth\dapp
+RD /S /Q %~dp0devChain\geth\nodes
+del %~dp0\devchain\geth\nodekey
+
+geth.exe  --datadir=devChain init genesis_dev.json
+geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
+
+```
+
+Now, you need to remove --mine to reduce the amount of workload the CPU will have to perform. Your notepad should now look like this: _**Note: you can turn on the miner function again in the Command Prompt by using Geth --miner**_
+```
+RD /S /Q %~dp0devChain\geth\chainData
+RD /S /Q %~dp0devChain\geth\dapp
+RD /S /Q %~dp0devChain\geth\nodes
+del %~dp0\devchain\geth\nodekey
+
+geth.exe  --datadir=devChain init genesis_dev.json
+geth.exe --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
+
+```
+Finally, give the initial PC the ability to attach by inserting `--rpcaddr "0.0.0.0"`. Your notepad should now read:
+```
+
+Now, you need to remove --mine to reduce the amount of workload the CPU will have to perform. Your notepad should now look like this: _**Note: you can turn on the miner function again in the Command Prompt by using Geth --miner**_
+```
+RD /S /Q %~dp0devChain\geth\chainData
+RD /S /Q %~dp0devChain\geth\dapp
+RD /S /Q %~dp0devChain\geth\nodes
+del %~dp0\devchain\geth\nodekey
+
+geth.exe  --datadir=devChain init genesis_dev.json
+geth.exe --rpc --rpcaddr "0.0.0.0" --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
+
+```
+
+## Step 5: Create a Transaction
 
 Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction. Since this is a test transaction, technically this is a 'call' method and will require a test case to be run. Juan Blanco uses XUnit, but we use NUnit. Just make sure you download one of the two from NuGet to ensure that the program works. **Note: There are commented lines throughout the code below explaining why each line or lines of code are typed**
 
