@@ -24,10 +24,11 @@ After the code is written, compile the new contract: (View>Command Palette>Compi
 
 The next step is to open Visual Studio and create a new project. After the project has been created, download &install Nethereum.web3 & Nethereum.Geth from NuGet. 
 
-## Step 4: Setting up Testchain
+## Step 3: Setting up Testchain
 
+After downloading and installing **Geth**, open up a Command Prompt. In the Command Prompt, navigate to your **Geth.exe** program. Your Command Prompt should look something like this: 
 
-## Step 3: Create a Transaction
+## Step 4: Create a Transaction
 
 Now that you have installed the required dependences, it is time to create and mine (verify) that transaction on a testchain. Using the code below, you can run and verify a simple transaction 
 
