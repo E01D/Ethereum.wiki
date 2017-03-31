@@ -38,7 +38,7 @@ C:\Program Files\Geth>geth --testnet
 ```
 ## Step 4: Create a Transaction
 
-Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction 
+Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction. Since this is a test transaction, techincally this is a 'call' method and will require a test case to be run. Juan Blanco uses XUnit, but we use NUnit. Just make sure you download one of the two from NuGet to ensure that the program works. 
 
 ```C#
 using System;
