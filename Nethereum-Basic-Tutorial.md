@@ -22,7 +22,7 @@ After the code is written, compile the new contract: (View>Command Palette>Compi
 
 ## Step 2: Install Nethereum
 
-The next step is to open Visual Studio and create a new project. After the project has been created, download &install Nethereum.web3 & Nethereum.Geth from NuGet. 
+The next step is to open Visual Studio and create a new project. After the project has been created, install Nethereum.web3 & Nethereum.Geth from NuGet. 
 
 ## Step 3: Setting up Testchain
 
