@@ -4,7 +4,7 @@ Hello all, if you have reached this page then you probably would like to learn t
 
 ## Step 1: Create a Smart Contract using Solidity
 
-The first thing that you should do is open up Visual Studio Code & download Solidity. (View>Command Palette>Install Extensions>Solidity). After Solidity is installed, change your current editor to a .sol file. Mine is "Test.sol". Then write the code below: 
+The first thing that you should do is open up Visual Studio Code & download the Solidity extensions. (View>Command Palette>Install Extensions>Solidity). After Solidity is installed, change your current editor to a .sol file. Mine is "Test.sol". Then write the code below: 
 ```C#
 contract test {
     int _multiplier;
