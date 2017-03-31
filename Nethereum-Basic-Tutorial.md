@@ -58,7 +58,7 @@ geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devC
 ```
 ## Step 4: Create a Transaction
 
-Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction. Since this is a test transaction, techincally this is a 'call' method and will require a test case to be run. Juan Blanco uses XUnit, but we use NUnit. Just make sure you download one of the two from NuGet to ensure that the program works. 
+Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction. Since this is a test transaction, technically this is a 'call' method and will require a test case to be run. Juan Blanco uses XUnit, but we use NUnit. Just make sure you download one of the two from NuGet to ensure that the program works. **Note: There are commented lines throughout the code below explaining why each line or lines of code are typed**
 
 ```C#
 using System;
