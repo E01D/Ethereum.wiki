@@ -104,8 +104,19 @@ geth.exe --rpc --rpcaddr "0.0.0.0" --networkid=39318 --cache=2048 --maxpeers=0 -
 ```
 ## Step 5: Attaching Primary Computer (Optional)
 
+Since your secondary computer is now running the testchain, this should free up disk space on your primary computer. To attach your primary computer to your secondary computer's test chain, open up a Command Prompt on your primary computer & navigate to Geth. My Command Prompt looks like this:
 
+```
+C:\Program Files\Geth>
 
+```
+To attach your computer, simply type <geth --attach https://ALTERNATE.PC.IP.ADDRESS:8545>. It should look like this, but with your alternate computer's IP address.
+
+```
+C:\Program Files\Geth>geth --attach https://192.168.1.102:8545
+
+```
+**NOTE: IF YOU DO NOT USE YOUR SECONDARY COMPUTER'S IP ADDRESS, THIS WILL FAIL.**
 ## Step 6: Create a Transaction
 
 Now that you have installed the required dependencies, and started your test chain, it is time to create and mine (verify) that transaction on a test chain. Using the code below, you can run and verify a simple transaction. Since this is a test transaction, technically this is a 'call' method and will require a test case to be run. Juan Blanco uses XUnit, but we use NUnit. Just make sure you download one of the two from NuGet to ensure that the program works. **Note: There are commented lines throughout the code below explaining why each line or lines of code are typed**
