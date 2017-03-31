@@ -110,8 +110,7 @@ Since your secondary computer is now running the testchain, this should free up 
 C:\Program Files\Geth>
 
 ```
-To attach your computer, simply type <geth --attach https://ALTERNATE.PC.IP.ADDRESS:8545>. It should look like this, but with your alternate computer's IP address.
-
+To attach your computer, simply type <geth --attach https://ALTERNATE.PC.IP.ADDRESS:8545. It should look like this, but with your alternate computer's IP address: 
 ```
 C:\Program Files\Geth>geth --attach https://192.168.1.102:8545
 
