@@ -74,7 +74,7 @@ geth.exe --mine --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devC
 
 ```
 
-Now, you need to remove --mine to reduce the amount of workload the CPU will have to perform. Your notepad should now look like this: _**Note: you can turn on the miner function again in the Command Prompt by using Geth --miner**_
+Now, you need to remove --mine to reduce the amount of workload the CPU will have to perform. Your notepad should now look like this: 
 ```
 RD /S /Q %~dp0devChain\geth\chainData
 RD /S /Q %~dp0devChain\geth\dapp
@@ -85,6 +85,9 @@ geth.exe  --datadir=devChain init genesis_dev.json
 geth.exe --rpc --networkid=39318 --cache=2048 --maxpeers=0 --datadir=devChain  --rpccorsdomain "*" --rpcapi "eth,web3,personal,net,miner,admin,debug" --ipcapi "eth,web3,personal,net,miner,admin" --verbosity 0 console  
 
 ```
+_**Note: you can turn on the miner function again in the Command Prompt by using Geth --miner**_
+
+
 Finally, give the initial PC the ability to attach by inserting `--rpcaddr "0.0.0.0"`. Your notepad should now read:
 ```
 
