@@ -1,6 +1,6 @@
 # Geth & Smart Contract Troubleshooting
 
-This is where I will post problems & solutions I run across when creating Smart Contracts with Solidity, Geth, and Nethereum. Feel free to add to the list, but please keep the heading sections in numerical order. If my fix did not work for you, please let me know at bennett.farley@e01d.com and I might be able to help you out! Good luck developers!
+This is where I will post problems & solutions I run across when creating Smart Contracts with Solidity, Geth, and Nethereum. Feel free to add to the list, but please keep the heading sections in numerical order. If my solution did not work for you, please let me know at bennett.farley@e01d.com and I might be able to help you out! Good luck developers!
 
 ## Problem 1: Geth Stuck at "starting server"
 
