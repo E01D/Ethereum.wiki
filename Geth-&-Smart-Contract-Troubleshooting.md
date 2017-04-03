@@ -21,7 +21,7 @@ I0403 11:00:24.585753 core/blockchain.go:220] Last block: #6 [1f1aed8e…] TD=12
 I0403 11:00:24.586756 core/blockchain.go:221] Fast block: #6 [1f1aed8e…] TD=120116547579
 I0403 11:00:24.586756 p2p/server.go:340] Starting Server
 ``` 
-The Command Prompt would just sit here. Instead, type ```geth --nat=non```.
+The Command Prompt would just sit here. Instead, type ```geth --nat=none```.
 
 The Prompt will now be fixed and should look like this:
 ``` 
