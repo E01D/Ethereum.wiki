@@ -1,4 +1,4 @@
-# Step 1: Download Ethereum Wallet
+## Step 1: Download Ethereum Wallet
 
 To create an account using Ethereum Wallet, you first need to download the Ethereum Wallet application from this site:
 https://github.com/ethereum/mist/releases **Note: Be sure to download the correct version of the application for your OS and Hardware**
