@@ -3,9 +3,34 @@
 * Geth can be found at: https://github.com/ethereum/go-ethereum/releases
 * Unzip Geth and move the program to your Program Files
 ### Step 2 - Run Geth
-* Run Geth by first opening up a command prompt (press windows key, then type cmd, and press enter)
-* Change directory to C:\ by typing cd\ and hitting enter
-* Your display should say C:\>
+* Run Geth by first opening up a command prompt (press windows key, then type cmd, and press enter)  
+  
+Change directory to C:\ by typing cd\ and hitting enter:
+```
+C:\Users\Bennett Farley>cd\
+```
+Your display should read C:\>
+```
+C:\>
+```
+Now, navigate to your Program Files folder by typing 'cd prog' and pressing tab after to auto complete.
+```
+C:\>cd prog
+```
+**TAB**
+```
+C:\>cd Program Files
+```
+Your Command Prompt should now look like this:
+```
+C:\Program Files>
+```
+Type 'Geth' and hit tab again
+```
+C:\Program Files>Geth
+```
+Finally, to run Geth, just hit enter!
+
 ### Step 3 - Create Geth Account
 * In the same prompt type ‘Geth account new’. It should look like “C:\>Geth account new” and press enter.
 * Now enter in a password. **Remember this password as this will create a new wallet. If you lose the password you will lose your mining rewards.**
