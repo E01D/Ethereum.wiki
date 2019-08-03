@@ -11,7 +11,7 @@ Next, multiply your gas times 18 to gas in terms of Gwei. We need 21713 gas, so 
 
 ## Step Three: Convert Gwei to Ether
 
-We found a reliable Gwei to Ether [calculator] (http://ether.fund/tool/converter) at ether.fund. We had 390, 834 Gwei and the calculator told us this equaled 0.000390834 Ether.
+
 
 ## Step 4: Convert Ether to Gas
 
